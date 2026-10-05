@@ -40,7 +40,7 @@ export function getEmailSignature(): string {
       </td>
       <td style="white-space:nowrap;">
         <span style="color:#374151;font-size:13px;font-family:Arial,Helvetica,sans-serif;">
-          <span style="margin-right:5px;">&#128205;</span>Southport, PR9 9SA
+          <span style="margin-right:5px;">&#128205;</span>London, E17 3NU
         </span>
       </td>
     </tr>
